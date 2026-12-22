@@ -1,1 +1,1 @@
-CREATE DATABASE notificacao;
+CREATE DATABASE notification;

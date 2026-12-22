@@ -4,7 +4,7 @@ services:
     environment:
       POSTGRES_USER: app
       POSTGRES_PASSWORD: app
-      POSTGRES_DB: agendamento
+      POSTGRES_DB: scheduling
     ports: ["5432:5432"]
     volumes:
       - ./docker/init.sql:/docker-entrypoint-initdb.d/init.sql
